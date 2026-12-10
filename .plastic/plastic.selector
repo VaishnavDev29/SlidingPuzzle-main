@@ -1,0 +1,4 @@
+repository "SlidingPuzzle-main 2026-10-25_18-20-57/SlidingPuzzle-main@13469947269576@cloud"
+  path "/"
+    br "/main"
+    co "/main"
